@@ -1,0 +1,1072 @@
+[
+    {
+        "id": 1,
+        "title": "Terraria",
+        "price": 220,
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1769844435",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Sandbox"
+        ],
+        "overview": "Dig, fight, explore, and build in a vast sandbox world.",
+        "description": "Terraria is a 2D sandbox adventure game where players explore procedurally generated worlds, gather resources, craft items, and battle a wide variety of enemies and bosses. The game focuses on exploration, building structures, upgrading gear, and uncovering hidden secrets underground and across different biomes.",
+        "developer": "Re-Logic",
+        "publisher": "Re-Logic",
+        "platform": [
+            "Steam",
+            "Android",
+            "iOS"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows XP, Vista, 7, 8/8.1, 10",
+                "processor": "2.0 GHz",
+                "memory": "2.5 GB RAM",
+                "storage": "200 MB available space",
+                "graphics": "128 MB VRAM (Shader Model 2.0+)"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "Dual Core 3.0 GHz",
+                "memory": "4 GB RAM",
+                "graphics": "256 MB VRAM",
+                "storage": "200 MB available space"
+            }
+        }
+    },
+    {
+        "id": 2,
+        "title": "Stardew Valley",
+        "price": 315,
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/capsule_616x353.jpg?t=1754692865",
+        "genre": [
+            "Simulation",
+            "RPG",
+            "Farming"
+        ],
+        "overview": "Build your dream farm and become part of a lively rural community.",
+        "description": "Stardew Valley is a farming simulation RPG where players inherit an old farm and transform it into a thriving homestead. You can grow crops, raise animals, mine for resources, fish, craft items, and build relationships with the villagers. The game offers a relaxing open-ended experience with seasonal events, exploration, and cooperative multiplayer.",
+        "developer": "ConcernedApe",
+        "publisher": "ConcernedApe",
+        "platform": [
+            "Steam",
+            "Android",
+            "iOS"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "Intel Core i5-2300 / AMD FX-4350",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 460 / Radeon HD 5850",
+                "storage": "1 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+                "memory": "16 GB RAM",
+                "graphics": "GeForce GTX 970 / Radeon RX 570",
+                "storage": "1 GB available space"
+            }
+        }
+    },
+    {
+        "id": 3,
+        "title": "Core Keeper",
+        "price": 319,
+        "image": "https://cdn1.epicgames.com/spt-assets/087cc93d0ada4e88ad6fefc57cfd07fa/core-keeper-y54r8.jpg",
+        "genre": [
+            "Sandbox",
+            "Adventure",
+            "Survival"
+        ],
+        "overview": "Explore an underground world filled with secrets, resources, and ancient creatures.",
+        "description": "Core Keeper is a sandbox survival adventure game where players explore a mysterious underground world. Gather resources, craft equipment, build bases, farm crops, and defeat powerful bosses. The game focuses on cooperative exploration and base building, allowing players to uncover ancient technology and expand their underground civilization.",
+        "developer": "Pugstorm",
+        "publisher": "Fireshine Games",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "Intel Core i5-2300 / AMD FX-4350",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 460 / Radeon HD 5850",
+                "storage": "1 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+                "memory": "16 GB RAM",
+                "graphics": "GeForce GTX 970 / Radeon RX 570",
+                "storage": "1 GB available space"
+            }
+        }
+    },
+    {
+        "id": 4,
+        "title": "Hollow Knight",
+        "price": 315,
+        "image": "https://image.api.playstation.com/vulcan/img/rnd/202010/1520/7XWcd2Kg44o1IzyY1L7czyyS.png",
+        "genre": [
+            "Action",
+            "Metroidvania",
+            "Adventure"
+        ],
+        "overview": "Explore a vast ruined kingdom of insects and heroes.",
+        "description": "Hollow Knight is a 2D action-adventure game set in the mysterious underground kingdom of Hallownest. Players control a silent knight exploring ancient ruins, battling dangerous creatures, discovering hidden secrets, and gaining new abilities. The game focuses on challenging combat, atmospheric exploration, and interconnected world design.",
+        "developer": "Team Cherry",
+        "publisher": "Team Cherry",
+        "platform": [
+            "Steam",
+            "Nintendo Switch",
+            "PlayStation",
+            "Xbox"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 7 (64-bit)",
+                "processor": "Intel Core 2 Duo E5200",
+                "memory": "4 GB RAM",
+                "graphics": "GeForce 9800GTX+",
+                "storage": "9 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 10 (64-bit)",
+                "processor": "Intel Core i5",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 560",
+                "storage": "9 GB available space"
+            }
+        }
+    },
+    {
+        "id": 5,
+        "title": "Resident Evil Requiem",
+        "price": 1990,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202512/1506/3878ff92261c1fda7ce03772ac149514ce6f6bf5c715e64b.png",
+        "genre": [
+            "Survival Horror",
+            "Action",
+            "Adventure"
+        ],
+        "overview": "Survive a new nightmare in the next chapter of the Resident Evil saga.",
+        "description": "Resident Evil 9: Requiem continues the iconic survival horror series with a darker story, new characters, and terrifying enemies. Players must explore dangerous environments, manage limited resources, solve puzzles, and survive encounters with horrifying bio-organic weapons. The game emphasizes atmosphere, tension, and cinematic storytelling.",
+        "developer": "Capcom",
+        "publisher": "Capcom",
+        "platform": [
+            "Steam",
+            "PlayStation 5",
+            "Xbox Series X/S"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10 (64-bit)",
+                "processor": "Intel Core i5-7500 / AMD Ryzen 3 1200",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 1060 / Radeon RX 580",
+                "storage": "70 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 11 (64-bit)",
+                "processor": "Intel Core i7-9700 / AMD Ryzen 5 3600",
+                "memory": "16 GB RAM",
+                "graphics": "GeForce RTX 3060 / Radeon RX 6700 XT",
+                "storage": "70 GB available space"
+            }
+        }
+    },
+    {
+        "id": 6,
+        "title": "Plants vs. Zombies",
+        "price": 149,
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3590/header.jpg",
+        "genre": [
+            "Strategy",
+            "Tower Defense",
+            "Casual"
+        ],
+        "overview": "Defend your house from waves of zombies using powerful plants.",
+        "description": "Plants vs. Zombies is a tower defense game where players must defend their home from waves of zombies by planting different types of plants with unique abilities. Each plant serves a special purpose such as attacking zombies, slowing them down, or generating resources. As the game progresses, players unlock new plants, face tougher enemies, and strategize their garden defenses.",
+        "developer": "PopCap Games",
+        "publisher": "Electronic Arts",
+        "platform": [
+            "Steam",
+            "Android",
+            "iOS"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows XP / Vista / 7",
+                "processor": "1.2 GHz Processor",
+                "memory": "1 GB RAM",
+                "graphics": "DirectX 8 Compatible",
+                "storage": "65 MB available space"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "2.0 GHz Processor",
+                "memory": "2 GB RAM",
+                "graphics": "DirectX 9 Compatible",
+                "storage": "65 MB available space"
+            }
+        }
+    },
+    {
+        "id": 7,
+        "title": "Toram Online",
+        "price": 0,
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1827180/capsule_616x353.jpg?t=1760496403",
+        "genre": [
+            "MMORPG",
+            "Fantasy",
+            "Adventure"
+        ],
+        "overview": "Explore a massive fantasy world and create your own character freely.",
+        "description": "Toram Online is a free-to-play MMORPG that allows players to explore a large fantasy world without fixed classes. Players can freely customize their characters, choose different weapons, and develop their own combat styles. The game features cooperative multiplayer, boss battles, crafting systems, and a deep character progression system.",
+        "developer": "Asobimo",
+        "publisher": "Asobimo",
+        "platform": [
+            "Android",
+            "iOS",
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "Intel Core i3",
+                "memory": "4 GB RAM",
+                "graphics": "Intel HD Graphics 4000",
+                "storage": "2 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "Intel Core i5",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 750",
+                "storage": "2 GB available space"
+            }
+        }
+    },
+    {
+        "id": 8,
+        "title": "Minecraft",
+        "price": 1090,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0401/165b1afdf14c26321af90746e4a42e23416bb74eafd34b0c.png",
+        "genre": [
+            "Sandbox",
+            "Survival",
+            "Adventure"
+        ],
+        "overview": "Build, explore, and survive in an infinite blocky world.",
+        "description": "Minecraft is a sandbox game where players can explore an infinite procedurally generated world made of blocks. Players gather resources, craft tools, build structures, and survive against hostile creatures. The game encourages creativity, exploration, and cooperation through both survival and creative gameplay modes.",
+        "developer": "Mojang Studios",
+        "publisher": "Xbox Game Studios",
+        "platform": [
+            "PC",
+            "Android",
+            "iOS",
+            "PlayStation",
+            "Xbox",
+            "Nintendo Switch"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "Intel Core i3-3210 / AMD A8-7600",
+                "memory": "4 GB RAM",
+                "graphics": "Intel HD Graphics 4000 / AMD Radeon R5",
+                "storage": "1 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 10 / 11",
+                "processor": "Intel Core i5-4690 / AMD Ryzen 3 1300X",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 700 Series / Radeon Rx 200",
+                "storage": "4 GB available space"
+            }
+        }
+    },
+    {
+        "id": 9,
+        "title": "Mimesis",
+        "price": 399,
+        "image": "https://sm.ign.com/t/ign_br/video/m/mimesis-of/mimesis-official-early-access-cinematic-launch-trailer_1abu.1280.png",
+        "genre": [
+            "Horror",
+            "Multiplayer",
+            "Survival"
+        ],
+        "overview": "Work together to survive in a world where monsters can imitate humans.",
+        "description": "Mimesis is a cooperative horror survival game where players must work together to survive against mysterious creatures that can mimic human behavior. The challenge comes from not knowing who or what can be trusted. Players explore dark environments, solve puzzles, and try to identify hidden threats before it's too late.",
+        "developer": "ReLU Games",
+        "publisher": "Krafton",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10 (64-bit)",
+                "processor": "Intel Core i5-8400",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 1060",
+                "storage": "20 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 11 (64-bit)",
+                "processor": "Intel Core i7-9700",
+                "memory": "16 GB RAM",
+                "graphics": "GeForce RTX 3060",
+                "storage": "20 GB available space"
+            }
+        }
+    },
+    {
+        "id": 10,
+        "title": "PEAK",
+        "price": 289,
+        "image": "https://images.squarespace-cdn.com/content/v1/55dc59cae4b07dc2ebbe3ea3/1750007457180-54Z74A82A8VYYKWLZ630/PEAK_KeyArt_No_Logo.png?format=2500w",
+        "genre": [
+            "Adventure",
+            "Exploration",
+            "Indie"
+        ],
+        "overview": "Climb mysterious mountains and uncover ancient secrets.",
+        "description": "PEAK is an exploration-focused adventure game where players climb towering mountains, navigate dangerous environments, and uncover ancient ruins hidden across the landscape. The game emphasizes atmospheric exploration, environmental puzzles, and survival mechanics as players push toward the highest peaks.",
+        "developer": "Aggro Crab",
+        "publisher": "Aggro Crab",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10 (64-bit)",
+                "processor": "Intel Core i5-7400",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 1050",
+                "storage": "10 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 11 (64-bit)",
+                "processor": "Intel Core i7-9700",
+                "memory": "16 GB RAM",
+                "graphics": "GeForce RTX 2060",
+                "storage": "10 GB available space"
+            }
+        }
+    },
+    {
+        "id": 11,
+        "title": "REPO",
+        "price": 329,
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3241660/2cff5912c1add2e009eb1c1c630a47ac06cb81a1/capsule_616x353.jpg?t=1765552338",
+        "genre": [
+            "Horror",
+            "Multiplayer",
+            "Co-op"
+        ],
+        "overview": "Retrieve valuable items from haunted locations with your team.",
+        "description": "REPO is a cooperative horror game where players work together to retrieve valuable items from dangerous and haunted locations. Using physics-based mechanics, players must carefully transport objects while avoiding terrifying threats that lurk in the environment. Communication and teamwork are key to surviving each mission.",
+        "developer": "Semiwork",
+        "publisher": "Semiwork",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10 (64-bit)",
+                "processor": "Intel Core i5-6600",
+                "memory": "8 GB RAM",
+                "graphics": "GeForce GTX 1060",
+                "storage": "15 GB available space"
+            },
+            "recommended": {
+                "os": "Windows 11 (64-bit)",
+                "processor": "Intel Core i7-9700",
+                "memory": "16 GB RAM",
+                "graphics": "GeForce RTX 3060",
+                "storage": "15 GB available space"
+            }
+        }
+    },
+    {
+        "id": 12,
+        "title": "Monster Hunter: World",
+        "price": 899,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202409/1002/db76ab694be57a4440a7a783bc8ac9a1eb169ad0188abf5a.jpg",
+        "genre": [
+            "Action",
+            "RPG",
+            "Co-op"
+        ],
+        "overview": "Hunt massive monsters in a living ecosystem.",
+        "description": "Monster Hunter: World lets players hunt gigantic monsters in a seamless ecosystem. Players track, battle, and capture creatures using a variety of weapons and strategies. Cooperative multiplayer enhances the hunting experience.",
+        "developer": "Capcom",
+        "publisher": "Capcom",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10 (64-bit)",
+                "processor": "Intel Core i5-4460",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 760",
+                "storage": "48 GB"
+            },
+            "recommended": {
+                "os": "Windows 10/11",
+                "processor": "Intel Core i7-3770",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 1060",
+                "storage": "48 GB"
+            }
+        }
+    },
+    {
+        "id": 13,
+        "title": "Far Cry 6",
+        "price": 1290,
+        "image": "https://cdn1.epicgames.com/b4565296c22549e4830c13bc7506642d/offer/TETRA_PREORDER_STANDARD%20EDITION_EPIC_Store_Landscape_2560x1440-2560x1440-827a9d1823ad230a0ea5a2efc7936370.jpg",
+        "genre": [
+            "FPS",
+            "Open World",
+            "Action"
+        ],
+        "overview": "Fight against a dictatorship in a tropical open world.",
+        "description": "Far Cry 6 puts players in a revolution against a tyrannical regime. Explore a vast island, use improvised weapons, and recruit allies to overthrow the government.",
+        "developer": "Ubisoft",
+        "publisher": "Ubisoft",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "Ryzen 3 1200",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 960",
+                "storage": "60 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "Ryzen 5 3600",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 2060",
+                "storage": "60 GB"
+            }
+        }
+    },
+    {
+        "id": 14,
+        "title": "Battlefield V",
+        "price": 1190,
+        "image": "https://gaming-cdn.com/images/products/612/orig/battlefield-5-pc-game-ea-app-cover.jpg?v=1729758248",
+        "genre": [
+            "FPS",
+            "War",
+            "Multiplayer"
+        ],
+        "overview": "Experience World War II combat.",
+        "description": "Battlefield V delivers intense World War II battles with large-scale multiplayer and immersive single-player war stories.",
+        "developer": "DICE",
+        "publisher": "EA",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "Intel i5-6600K",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 1050",
+                "storage": "50 GB"
+            },
+            "recommended": {
+                "os": "Windows 10/11",
+                "processor": "Intel i7-4790",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 2060",
+                "storage": "50 GB"
+            }
+        }
+    },
+    {
+        "id": 15,
+        "title": "Palworld",
+        "price": 399,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202407/0207/5a52ade92affafa4c4353c97110026811a365b65d6bad64e.jpg",
+        "genre": [
+            "Survival",
+            "Open World",
+            "Multiplayer"
+        ],
+        "overview": "Survive with creatures called Pals.",
+        "description": "Palworld combines creature collection with survival gameplay. Players can build, farm, fight, and explore alongside creatures called Pals.",
+        "developer": "Pocketpair",
+        "publisher": "Pocketpair",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-3570K",
+                "memory": "16 GB RAM",
+                "graphics": "GTX 1050",
+                "storage": "40 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-7700K",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 2070",
+                "storage": "40 GB"
+            }
+        }
+    },
+    {
+        "id": 16,
+        "title": "Dead by Daylight",
+        "price": 369,
+        "image": "https://blizzstoreperu.com/cdn/shop/products/031IHhxEk8txw0w3IKfGXFiW_png.jpg?v=1630904398",
+        "genre": [
+            "Horror",
+            "Multiplayer",
+            "Survival"
+        ],
+        "overview": "Escape from a killer or hunt survivors.",
+        "description": "Dead by Daylight is an asymmetric multiplayer horror game where one player is the killer and others are survivors trying to escape.",
+        "developer": "Behaviour Interactive",
+        "publisher": "Behaviour Interactive",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "Intel i3-4170",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 460",
+                "storage": "50 GB"
+            },
+            "recommended": {
+                "os": "Windows 10/11",
+                "processor": "Intel i5-6600",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 1060",
+                "storage": "50 GB"
+            }
+        }
+    },
+    {
+        "id": 17,
+        "title": "Cyberpunk 2077",
+        "price": 1590,
+        "image": "https://cdn1.epicgames.com/offer/77f2b98e2cef40c8a7437518bf420e47/EGS_Cyberpunk2077_CDPROJEKTRED_S1_03_2560x1440-359e77d3cd0a40aebf3bbc130d14c5c7",
+        "genre": [
+            "RPG",
+            "Open World",
+            "Action"
+        ],
+        "overview": "Live in a futuristic cyber city.",
+        "description": "Cyberpunk 2077 is an open-world RPG set in Night City where players take on missions, customize their character, and explore a futuristic dystopia.",
+        "developer": "CD Projekt Red",
+        "publisher": "CD Projekt",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-3570K",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 970",
+                "storage": "70 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-12700",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 3060",
+                "storage": "70 GB"
+            }
+        }
+    },
+    {
+        "id": 18,
+        "title": "Red Dead Redemption 2",
+        "price": 1890,
+        "image": "https://image.api.playstation.com/vulcan/img/rnd/202011/1215/WyHa1BM3ISDVqYSEUMB9VZJs.png",
+        "genre": [
+            "Open World",
+            "Adventure",
+            "Story Rich"
+        ],
+        "overview": "Live as an outlaw in the Wild West.",
+        "description": "Red Dead Redemption 2 is a story-driven open-world game set in the late 1800s, featuring immersive storytelling and realistic environments.",
+        "developer": "Rockstar Games",
+        "publisher": "Rockstar Games",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-2500K",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 770",
+                "storage": "150 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-4770K",
+                "memory": "12 GB RAM",
+                "graphics": "RTX 2060",
+                "storage": "150 GB"
+            }
+        }
+    },
+    {
+        "id": 19,
+        "title": "Grand Theft Auto V",
+        "price": 899,
+        "image": "https://cdn1.epicgames.com/offer/b0cd075465c44f87be3b505ac04a2e46/EGS_GrandTheftAutoVEnhanced_RockstarNorth_S1_2560x1440-906d8ae76a91aafc60b1a54c23fab496",
+        "genre": [
+            "Open World",
+            "Action",
+            "Crime"
+        ],
+        "overview": "Experience crime in a massive city.",
+        "description": "GTA V offers an open-world experience with multiple protagonists and a huge online mode.",
+        "developer": "Rockstar Games",
+        "publisher": "Rockstar Games",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-3470",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 660",
+                "storage": "110 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-8700",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 2060",
+                "storage": "110 GB"
+            }
+        }
+    },
+    {
+        "id": 20,
+        "title": "Undertale",
+        "price": 220,
+        "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/391540/header.jpg",
+        "genre": [
+            "Indie",
+            "RPG"
+        ],
+        "overview": "A unique RPG where choices matter.",
+        "description": "Undertale is a story-driven RPG where players can choose to fight or spare enemies, affecting the story outcome.",
+        "developer": "Toby Fox",
+        "publisher": "Toby Fox",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 7",
+                "processor": "2GHz",
+                "memory": "2 GB RAM",
+                "graphics": "Integrated",
+                "storage": "200 MB"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "2GHz",
+                "memory": "4 GB RAM",
+                "graphics": "Integrated",
+                "storage": "200 MB"
+            }
+        }
+    },
+    {
+        "id": 21,
+        "title": "Don't Starve Together",
+        "price": 315,
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/219740/e29d62f29db1c41f3a026db22e510e355025b306/capsule_616x353.jpg?t=1773870870",
+        "genre": [
+            "Survival",
+            "Co-op",
+            "Indie"
+        ],
+        "overview": "Survive in a dark wilderness.",
+        "description": "Don't Starve Together is a multiplayer survival game where players must gather resources and survive harsh conditions.",
+        "developer": "Klei Entertainment",
+        "publisher": "Klei Entertainment",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 7",
+                "processor": "1.7GHz",
+                "memory": "4 GB RAM",
+                "graphics": "Intel HD",
+                "storage": "3 GB"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "2GHz",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 660",
+                "storage": "3 GB"
+            }
+        }
+    },
+    {
+        "id": 22,
+        "title": "It Takes Two",
+        "price": 1290,
+        "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/store/software/switch/70010000049281/e7200824041808289d4a65589ed368f7e08dc2e538a5fd7ee9f8d39e58015c24",
+        "genre": [
+            "Co-op",
+            "Adventure",
+            "Puzzle"
+        ],
+        "overview": "A co-op adventure about relationships.",
+        "description": "It Takes Two is a cooperative game where players solve puzzles and explore a creative world together.",
+        "developer": "Hazelight Studios",
+        "publisher": "EA",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i3-2100",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 660",
+                "storage": "50 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i5-3570K",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 2060",
+                "storage": "50 GB"
+            }
+        }
+    },
+    {
+        "id": 23,
+        "title": "Overcooked! 2",
+        "price": 479,
+        "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/egs-overcooked2-Wide_2560x1440-808fbab09ed3ab49d6d0107683cbba8b",
+        "genre": [
+            "Party",
+            "Co-op",
+            "Simulation"
+        ],
+        "overview": "Cook with friends in chaotic kitchens.",
+        "description": "Overcooked! 2 is a fun chaotic cooking game where players must work together under pressure.",
+        "developer": "Ghost Town Games",
+        "publisher": "Team17",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 7",
+                "processor": "i3-2100",
+                "memory": "4 GB RAM",
+                "graphics": "GTX 630",
+                "storage": "3 GB"
+            },
+            "recommended": {
+                "os": "Windows 10",
+                "processor": "i5-6600",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 960",
+                "storage": "3 GB"
+            }
+        }
+    },
+    {
+        "id": 24,
+        "title": "Baldur's Gate 3",
+        "price": 1599,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/3098481c9164bb5f33069b37e49fba1a572ea3b89971ee7b.jpg",
+        "genre": [
+            "RPG",
+            "Turn-Based",
+            "Story Rich"
+        ],
+        "overview": "Embark on an epic D&D adventure.",
+        "description": "Baldur's Gate 3 is a deep role-playing game with turn-based combat, rich storytelling, and player-driven choices set in the Dungeons & Dragons universe.",
+        "developer": "Larian Studios",
+        "publisher": "Larian Studios",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-4690",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 970",
+                "storage": "150 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-8700K",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 3060",
+                "storage": "150 GB"
+            }
+        }
+    },
+    {
+        "id": 25,
+        "title": "Black Myth: Wukong",
+        "price": 1490,
+        "image": "https://cdn1.epicgames.com/spt-assets/ca9ef1bcf2f54043baac351366aec677/black-myth-wukong-jz9yr.jpg",
+        "genre": [
+            "Action",
+            "RPG",
+            "Souls-like"
+        ],
+        "overview": "Journey through a mythological world inspired by Chinese legends.",
+        "description": "Black Myth: Wukong is an action RPG inspired by Journey to the West, featuring fast-paced combat and stunning visuals powered by Unreal Engine 5.",
+        "developer": "Game Science",
+        "publisher": "Game Science",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-8400",
+                "memory": "16 GB RAM",
+                "graphics": "GTX 1060",
+                "storage": "130 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-9700",
+                "memory": "32 GB RAM",
+                "graphics": "RTX 3070",
+                "storage": "130 GB"
+            }
+        }
+    },
+    {
+        "id": 26,
+        "title": "God of War Ragnarök",
+        "price": 1990,
+        "image": "https://media.wired.com/photos/639bf35a24c352e627eccc43/3:2/w_2560%2Cc_limit/Ragnaro%25CC%2588k-culture-ar1qdh.jpg",
+        "genre": [
+            "Action",
+            "Adventure",
+            "Story Rich"
+        ],
+        "overview": "Kratos and Atreus face Ragnarok.",
+        "description": "God of War Ragnarök continues the journey of Kratos and Atreus in a mythological Norse world filled with epic battles and emotional storytelling.",
+        "developer": "Santa Monica Studio",
+        "publisher": "Sony Interactive Entertainment",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-4670K",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 1060",
+                "storage": "120 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-8700",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 3060",
+                "storage": "120 GB"
+            }
+        }
+    },
+    {
+        "id": 27,
+        "title": "Expedition 33",
+        "price": 990,
+        "image": "https://cdn1.epicgames.com/spt-assets/330dace5ffc74156987f91d454ac544b/project-w-1kt2x.jpg",
+        "genre": [
+            "RPG",
+            "Turn-Based",
+            "Fantasy"
+        ],
+        "overview": "A mysterious expedition against fate.",
+        "description": "Expedition 33 is a fantasy RPG where players embark on a journey to stop a mysterious force that erases people every year.",
+        "developer": "Sandfall Interactive",
+        "publisher": "Kepler Interactive",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-8400",
+                "memory": "16 GB RAM",
+                "graphics": "GTX 1060",
+                "storage": "60 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-9700",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 3060",
+                "storage": "60 GB"
+            }
+        }
+    },
+    {
+        "id": 28,
+        "title": "Hogwarts Legacy",
+        "price": 1590,
+        "image": "https://cdn1.epicgames.com/offer/e97659b501af4e3981d5430dad170911/EGS_HogwartsLegacy_AvalancheSoftware_S1_2560x1440-aa80981dd7c9b3f26b12606974a76dba_2560x1440-aa80981dd7c9b3f26b12606974a76dba",
+        "genre": [
+            "RPG",
+            "Open World",
+            "Magic"
+        ],
+        "overview": "Experience life as a Hogwarts student.",
+        "description": "Hogwarts Legacy is an open-world RPG set in the Wizarding World where players attend Hogwarts and learn magic.",
+        "developer": "Avalanche Software",
+        "publisher": "Warner Bros.",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-6600",
+                "memory": "16 GB RAM",
+                "graphics": "GTX 960",
+                "storage": "85 GB"
+            },
+            "recommended": {
+                "os": "Windows 11",
+                "processor": "i7-8700",
+                "memory": "16 GB RAM",
+                "graphics": "RTX 3060",
+                "storage": "85 GB"
+            }
+        }
+    },
+    {
+        "id": 29,
+        "title": "Sekiro: Shadows Die Twice",
+        "price": 1290,
+        "image": "https://www.activision.com/content/dam/atvi/activision/atvi-touchui/activision/games/game-details/sekiro/shadows-die-twice/sekiro-shadowsdietwice-2.jpg",
+        "genre": [
+            "Action",
+            "Souls-like"
+        ],
+        "overview": "Master precise combat in feudal Japan.",
+        "description": "Sekiro challenges players with precise sword combat and punishing difficulty in a dark reimagining of Japan.",
+        "developer": "FromSoftware",
+        "publisher": "Activision",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i3-2100",
+                "memory": "4 GB RAM",
+                "graphics": "GTX 760",
+                "storage": "25 GB"
+            },
+            "recommended": {
+                "os": "Windows 10/11",
+                "processor": "i5-2500K",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 970",
+                "storage": "25 GB"
+            }
+        }
+    },
+    {
+        "id": 30,
+        "title": "Final Fantasy VII Remake",
+        "price": 1390,
+        "image": "https://image.api.playstation.com/vulcan/ap/rnd/202102/1515/QWAEW2vifrno17MgdwtpZFNI.jpg",
+        "genre": [
+            "RPG",
+            "Action",
+            "Story Rich"
+        ],
+        "overview": "A modern reimagining of a legendary RPG.",
+        "description": "Final Fantasy VII Remake reimagines the iconic story of Cloud Strife and his fight against Shinra in Midgar. Featuring real-time combat combined with tactical elements, stunning visuals, and expanded story content.",
+        "developer": "Square Enix",
+        "publisher": "Square Enix",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10 (64-bit)",
+                "processor": "Intel Core i5-3330",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 780",
+                "storage": "100 GB"
+            },
+            "recommended": {
+                "os": "Windows 11 (64-bit)",
+                "processor": "Intel Core i7-3770",
+                "memory": "12 GB RAM",
+                "graphics": "RTX 2060",
+                "storage": "100 GB"
+            }
+        }
+    },
+    {
+        "id": 31,
+        "title": "The Witcher 3: Wild Hunt",
+        "price": 899,
+        "image": "https://cdn1.epicgames.com/offer/14ee004dadc142faaaece5a6270fb628/EGS_TheWitcher3WildHuntCompleteEdition_CDPROJEKTRED_S1_2560x1440-82eb5cf8f725e329d3194920c0c0b64f",
+        "genre": [
+            "RPG",
+            "Open World",
+            "Story Rich"
+        ],
+        "overview": "Hunt monsters in a vast fantasy world.",
+        "description": "The Witcher 3 is a story-driven RPG where players become Geralt of Rivia and explore a massive world full of quests and monsters.",
+        "developer": "CD Projekt Red",
+        "publisher": "CD Projekt",
+        "platform": [
+            "Steam"
+        ],
+        "system_requirements": {
+            "minimum": {
+                "os": "Windows 10",
+                "processor": "i5-2500K",
+                "memory": "6 GB RAM",
+                "graphics": "GTX 770",
+                "storage": "50 GB"
+            },
+            "recommended": {
+                "os": "Windows 10/11",
+                "processor": "i7-3770",
+                "memory": "8 GB RAM",
+                "graphics": "GTX 1060",
+                "storage": "50 GB"
+            }
+        }
+    }
+]
